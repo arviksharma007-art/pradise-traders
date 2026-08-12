@@ -1,2 +1,2 @@
-# pradise-traders
+DEMO
 a online science lab item website
