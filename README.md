@@ -1,2 +1,2 @@
 DEMO
-a online science lab item website
+a online ecommrace item website
